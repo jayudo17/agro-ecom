@@ -1,0 +1,705 @@
+/* =====================================
+   STEP 6: LAYOUT & RESPONSIVE DESIGN ENHANCEMENT
+   Modern responsive layout system for Farm2Door
+===================================== */
+
+/* ===== ENHANCED CONTAINER SYSTEM ===== */
+.container-fluid {
+  width: 100%;
+  padding-left: var(--space-4);
+  padding-right: var(--space-4);
+}
+
+.container-responsive {
+  width: 100%;
+  max-width: var(--container-xl);
+  margin: 0 auto;
+  padding-left: var(--space-4);
+  padding-right: var(--space-4);
+}
+
+/* Enhanced containers for specific breakpoints */
+.container-full {
+  width: 100%;
+  max-width: none;
+  margin: 0 auto;
+  padding-left: var(--space-4);
+  padding-right: var(--space-4);
+}
+
+/* ===== ENHANCED GRID SYSTEM ===== */
+.grid-responsive {
+  display: grid;
+  gap: var(--space-6);
+  width: 100%;
+}
+
+/* Auto-fit grids that respond to screen size */
+.grid-auto-fill {
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+}
+
+.grid-auto-fit {
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+/* Fixed column grids with responsive behavior */
+.grid-1 { grid-template-columns: 1fr; }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.grid-3 { grid-template-columns: repeat(3, 1fr); }
+.grid-4 { grid-template-columns: repeat(4, 1fr); }
+.grid-5 { grid-template-columns: repeat(5, 1fr); }
+.grid-6 { grid-template-columns: repeat(6, 1fr); }
+
+/* Responsive grid modifiers */
+@media (max-width: 1200px) {
+  .grid-6 { grid-template-columns: repeat(4, 1fr); }
+  .grid-5 { grid-template-columns: repeat(3, 1fr); }
+  .grid-4 { grid-template-columns: repeat(3, 1fr); }
+}
+
+@media (max-width: 968px) {
+  .grid-6,
+  .grid-5,
+  .grid-4,
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .grid-6,
+  .grid-5,
+  .grid-4,
+  .grid-3,
+  .grid-2 { grid-template-columns: 1fr; }
+}
+
+/* ===== ENHANCED FLEXBOX LAYOUTS ===== */
+.flex-responsive {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.flex-responsive-center {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.flex-responsive-between {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+/* Responsive flexbox direction changes */
+.flex-row-responsive {
+  display: flex;
+  flex-direction: row;
+  gap: var(--space-4);
+}
+
+@media (max-width: 768px) {
+  .flex-row-responsive {
+    flex-direction: column;
+  }
+}
+
+/* ===== PAGE LAYOUT COMPONENTS ===== */
+
+/* Enhanced page wrapper */
+.page-wrapper-responsive {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  width: 100%;
+}
+
+/* Main content area with proper spacing */
+.main-content-responsive {
+  flex: 1;
+  width: 100%;
+  max-width: var(--container-xl);
+  margin: 0 auto;
+  padding: var(--space-8) var(--space-4);
+}
+
+/* Section layouts */
+.section-responsive {
+  width: 100%;
+  padding: var(--space-16) var(--space-4);
+}
+
+.section-responsive-sm {
+  padding: var(--space-8) var(--space-4);
+}
+
+.section-responsive-lg {
+  padding: var(--space-24) var(--space-4);
+}
+
+/* Hero section layout */
+.hero-responsive {
+  width: 100%;
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-16) var(--space-4);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+@media (max-width: 768px) {
+  .hero-responsive {
+    min-height: 50vh;
+    padding: var(--space-12) var(--space-4);
+  }
+}
+
+/* ===== CARD LAYOUT ENHANCEMENTS ===== */
+
+/* Enhanced card containers */
+.card-container-responsive {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--space-6);
+  padding: var(--space-4);
+}
+
+.card-container-fluid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-6);
+  padding: var(--space-4);
+}
+
+/* Product grid enhancements */
+.product-grid-responsive {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: var(--space-6);
+  padding: var(--space-4);
+  width: 100%;
+}
+
+@media (max-width: 640px) {
+  .product-grid-responsive {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+}
+
+/* ===== DASHBOARD LAYOUTS ===== */
+
+/* Two-column dashboard layout */
+.dashboard-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: var(--space-6);
+  padding: var(--space-6);
+  min-height: calc(100vh - 200px);
+}
+
+@media (max-width: 1024px) {
+  .dashboard-layout {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+}
+
+/* Three-column dashboard layout */
+.dashboard-layout-three {
+  display: grid;
+  grid-template-columns: 1fr 2fr 1fr;
+  gap: var(--space-6);
+  padding: var(--space-6);
+  min-height: calc(100vh - 200px);
+}
+
+@media (max-width: 1200px) {
+  .dashboard-layout-three {
+    grid-template-columns: 1fr 2fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .dashboard-layout-three {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Dashboard card improvements */
+.dashboard-card-responsive {
+  background-color: var(--bg-primary);
+  border: 1px solid var(--border-secondary);
+  border-radius: var(--radius-lg);
+  padding: var(--space-6);
+  box-shadow: var(--shadow-sm);
+  transition: var(--transition-all);
+  height: fit-content;
+}
+
+.dashboard-card-responsive:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+/* ===== FORM LAYOUT ENHANCEMENTS ===== */
+
+/* Enhanced form containers */
+.form-container-responsive {
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: var(--space-6);
+}
+
+.form-container-wide {
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: var(--space-6);
+}
+
+/* Enhanced form grids */
+.form-grid-responsive {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: var(--space-4);
+}
+
+@media (max-width: 640px) {
+  .form-grid-responsive {
+    grid-template-columns: 1fr;
+  }
+}
+
+.form-grid-three {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-4);
+}
+
+@media (max-width: 968px) {
+  .form-grid-three {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .form-grid-three {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== CHECKOUT & PAYMENT LAYOUTS ===== */
+
+/* Enhanced checkout layout */
+.checkout-layout-responsive {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: var(--space-8);
+  padding: var(--space-6);
+  max-width: var(--container-xl);
+  margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .checkout-layout-responsive {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}
+
+/* Cart item layout */
+.cart-item-responsive {
+  display: grid;
+  grid-template-columns: 120px 1fr auto;
+  gap: var(--space-4);
+  padding: var(--space-4);
+  border: 1px solid var(--border-secondary);
+  border-radius: var(--radius-md);
+  background-color: var(--bg-primary);
+  align-items: center;
+}
+
+@media (max-width: 640px) {
+  .cart-item-responsive {
+    grid-template-columns: 1fr;
+    text-align: center;
+    gap: var(--space-3);
+  }
+}
+
+/* ===== SELLER & PRODUCT LAYOUTS ===== */
+
+/* Product detail layout */
+.product-detail-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: var(--space-8);
+  padding: var(--space-6);
+  max-width: var(--container-xl);
+  margin: 0 auto;
+}
+
+@media (max-width: 968px) {
+  .product-detail-layout {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}
+
+/* Seller profile layout */
+.seller-profile-layout {
+  display: grid;
+  grid-template-columns: 1fr 2fr;
+  gap: var(--space-8);
+  padding: var(--space-6);
+  max-width: var(--container-xl);
+  margin: 0 auto;
+}
+
+@media (max-width: 1024px) {
+  .seller-profile-layout {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}
+
+/* ===== ENHANCED SPACING SYSTEM ===== */
+
+/* Responsive padding utilities */
+.p-responsive {
+  padding: var(--space-4);
+}
+
+.px-responsive {
+  padding-left: var(--space-4);
+  padding-right: var(--space-4);
+}
+
+.py-responsive {
+  padding-top: var(--space-4);
+  padding-bottom: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .p-responsive { padding: var(--space-6); }
+  .px-responsive { padding-left: var(--space-6); padding-right: var(--space-6); }
+  .py-responsive { padding-top: var(--space-6); padding-bottom: var(--space-6); }
+}
+
+@media (min-width: 1024px) {
+  .p-responsive { padding: var(--space-8); }
+  .px-responsive { padding-left: var(--space-8); padding-right: var(--space-8); }
+  .py-responsive { padding-top: var(--space-8); padding-bottom: var(--space-8); }
+}
+
+/* Responsive margin utilities */
+.m-responsive {
+  margin: var(--space-4);
+}
+
+.mx-responsive {
+  margin-left: var(--space-4);
+  margin-right: var(--space-4);
+}
+
+.my-responsive {
+  margin-top: var(--space-4);
+  margin-bottom: var(--space-4);
+}
+
+@media (min-width: 640px) {
+  .m-responsive { margin: var(--space-6); }
+  .mx-responsive { margin-left: var(--space-6); margin-right: var(--space-6); }
+  .my-responsive { margin-top: var(--space-6); margin-bottom: var(--space-6); }
+}
+
+@media (min-width: 1024px) {
+  .m-responsive { margin: var(--space-8); }
+  .mx-responsive { margin-left: var(--space-8); margin-right: var(--space-8); }
+  .my-responsive { margin-top: var(--space-8); margin-bottom: var(--space-8); }
+}
+
+/* ===== RESPONSIVE TYPOGRAPHY ===== */
+
+/* Fluid typography system */
+.text-responsive-xs { font-size: clamp(0.7rem, 2vw, 0.75rem); }
+.text-responsive-sm { font-size: clamp(0.8rem, 2.5vw, 0.875rem); }
+.text-responsive-base { font-size: clamp(0.9rem, 3vw, 1rem); }
+.text-responsive-lg { font-size: clamp(1rem, 3.5vw, 1.125rem); }
+.text-responsive-xl { font-size: clamp(1.1rem, 4vw, 1.25rem); }
+.text-responsive-2xl { font-size: clamp(1.3rem, 5vw, 1.5rem); }
+.text-responsive-3xl { font-size: clamp(1.6rem, 6vw, 1.875rem); }
+.text-responsive-4xl { font-size: clamp(2rem, 7vw, 2.25rem); }
+.text-responsive-5xl { font-size: clamp(2.5rem, 8vw, 3rem); }
+
+/* Responsive heading system */
+.heading-responsive-1 {
+  font-size: clamp(2rem, 5vw, 3rem);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  margin-bottom: var(--space-6);
+}
+
+.heading-responsive-2 {
+  font-size: clamp(1.5rem, 4vw, 2.25rem);
+  font-weight: var(--font-weight-bold);
+  line-height: var(--line-height-tight);
+  margin-bottom: var(--space-4);
+}
+
+.heading-responsive-3 {
+  font-size: clamp(1.25rem, 3vw, 1.875rem);
+  font-weight: var(--font-weight-semibold);
+  line-height: var(--line-height-snug);
+  margin-bottom: var(--space-4);
+}
+
+/* ===== RESPONSIVE IMAGES ===== */
+
+/* Enhanced image containers */
+.image-responsive {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.image-container-responsive {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+}
+
+.image-aspect-square {
+  aspect-ratio: 1/1;
+}
+
+.image-aspect-video {
+  aspect-ratio: 16/9;
+}
+
+.image-aspect-photo {
+  aspect-ratio: 4/3;
+}
+
+.image-cover {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+
+/* ===== RESPONSIVE TABLES ===== */
+
+.table-responsive {
+  width: 100%;
+  overflow-x: auto;
+  margin: var(--space-4) 0;
+}
+
+.table-responsive table {
+  width: 100%;
+  min-width: 600px;
+  border-collapse: collapse;
+}
+
+@media (max-width: 768px) {
+  .table-responsive table,
+  .table-responsive thead,
+  .table-responsive tbody,
+  .table-responsive th,
+  .table-responsive td,
+  .table-responsive tr {
+    display: block;
+  }
+  
+  .table-responsive thead tr {
+    position: absolute;
+    top: -9999px;
+    left: -9999px;
+  }
+  
+  .table-responsive tr {
+    border: 1px solid var(--border-secondary);
+    margin-bottom: var(--space-4);
+    padding: var(--space-4);
+    border-radius: var(--radius-md);
+  }
+  
+  .table-responsive td {
+    border: none;
+    position: relative;
+    padding-left: 50%;
+    padding-bottom: var(--space-2);
+  }
+  
+  .table-responsive td:before {
+    content: attr(data-label) ": ";
+    position: absolute;
+    left: 6px;
+    width: 45%;
+    padding-right: var(--space-2);
+    white-space: nowrap;
+    font-weight: var(--font-weight-semibold);
+  }
+}
+
+/* ===== ENHANCED NAVIGATION LAYOUTS ===== */
+
+/* Breadcrumb responsive layout */
+.breadcrumb-responsive {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  padding: var(--space-4);
+  background-color: var(--bg-secondary);
+  border-radius: var(--radius-md);
+  margin-bottom: var(--space-6);
+}
+
+@media (max-width: 640px) {
+  .breadcrumb-responsive {
+    font-size: var(--font-size-sm);
+    padding: var(--space-3);
+  }
+}
+
+/* ===== UTILITY CLASSES FOR RESPONSIVE DESIGN ===== */
+
+/* Visibility utilities */
+.show-mobile {
+  display: none;
+}
+
+.hide-mobile {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .show-mobile {
+    display: block;
+  }
+  
+  .hide-mobile {
+    display: none;
+  }
+}
+
+.show-tablet {
+  display: none;
+}
+
+.hide-tablet {
+  display: block;
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .show-tablet {
+    display: block;
+  }
+  
+  .hide-tablet {
+    display: none;
+  }
+}
+
+.show-desktop {
+  display: none;
+}
+
+.hide-desktop {
+  display: block;
+}
+
+@media (min-width: 1025px) {
+  .show-desktop {
+    display: block;
+  }
+  
+  .hide-desktop {
+    display: none;
+  }
+}
+
+/* ===== ENHANCED ACCESSIBILITY ===== */
+
+/* Focus improvements for responsive design */
+@media (max-width: 768px) {
+  *:focus-visible {
+    outline: 3px solid var(--border-focus);
+    outline-offset: 3px;
+  }
+}
+
+/* Touch-friendly enhancements */
+@media (max-width: 768px) {
+  button,
+  .btn,
+  .nav-item,
+  .form-input,
+  .form-select,
+  .form-textarea {
+    min-height: 44px;
+    min-width: 44px;
+  }
+}
+
+/* ===== PRINT STYLES ===== */
+@media print {
+  .page-wrapper-responsive,
+  .main-content-responsive {
+    max-width: none;
+    padding: 0;
+    margin: 0;
+  }
+  
+  .grid-responsive,
+  .flex-responsive {
+    gap: var(--space-2);
+  }
+  
+  .card-container-responsive {
+    grid-template-columns: 1fr;
+    gap: var(--space-4);
+  }
+  
+  .dashboard-layout,
+  .dashboard-layout-three {
+    grid-template-columns: 1fr;
+  }
+  
+  .hide-print {
+    display: none !important;
+  }
+}
+
+/* ===== PERFORMANCE OPTIMIZATIONS ===== */
+
+/* Reduce motion for users who prefer it */
+@media (prefers-reduced-motion: reduce) {
+  .dashboard-card-responsive,
+  .card-container-responsive > *,
+  .product-grid-responsive > * {
+    transition: none;
+  }
+}
+
+/* High contrast mode support */
+@media (prefers-contrast: high) {
+  .dashboard-card-responsive,
+  .cart-item-responsive {
+    border-width: 2px;
+  }
+}

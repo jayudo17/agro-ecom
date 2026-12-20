@@ -1,0 +1,28 @@
+2025-09-11 20:07:54 - TO: emmanuelboateng@gmail.com - SUBJECT: 🎉 New Order Received - Order #45 - STATUS: SUCCESS - NOTE: Attempting to send real email
+2025-09-11 20:07:58 - TO: emmanuelboateng@gmail.com - SUBJECT: 🎉 New Order Received - Order #45 - STATUS: SUCCESS - NOTE: Email sent successfully
+2025-09-11 20:07:58 - TO: tilthazjerry@gmail.com - SUBJECT: ✅ Payment Successful - Order #45 - STATUS: SUCCESS - NOTE: Attempting to send real email
+2025-09-11 20:08:01 - TO: tilthazjerry@gmail.com - SUBJECT: ✅ Payment Successful - Order #45 - STATUS: SUCCESS - NOTE: Email sent successfully
+2025-09-12 00:22:33 - TO: janesarfo@gmail.com - SUBJECT: Product Approved - Onion - STATUS: SUCCESS - NOTE: Attempting to send real email
+2025-09-12 00:22:37 - TO: janesarfo@gmail.com - SUBJECT: Product Approved - Onion - STATUS: SUCCESS - NOTE: Email sent successfully
+2025-09-12 00:22:50 - TO: kwameeugene@gmail.com - SUBJECT: Product Approved - Tilapia - STATUS: SUCCESS - NOTE: Attempting to send real email
+2025-09-12 00:22:53 - TO: kwameeugene@gmail.com - SUBJECT: Product Approved - Tilapia - STATUS: SUCCESS - NOTE: Email sent successfully
+2025-09-12 00:23:01 - TO: michaelnana@gmail.com - SUBJECT: Product Approved - Rice - STATUS: SUCCESS - NOTE: Attempting to send real email
+2025-09-12 00:23:03 - TO: michaelnana@gmail.com - SUBJECT: Product Approved - Rice - STATUS: SUCCESS - NOTE: Email sent successfully
+2025-09-12 00:23:12 - TO: johndoe@gmail.com - SUBJECT: Product Approved - Oranges - STATUS: SUCCESS - NOTE: Attempting to send real email
+2025-09-12 00:23:15 - TO: johndoe@gmail.com - SUBJECT: Product Approved - Oranges - STATUS: SUCCESS - NOTE: Email sent successfully
+2025-09-12 00:23:21 - TO: kwekuedward@gmail.com - SUBJECT: Product Approved - Beef - STATUS: SUCCESS - NOTE: Attempting to send real email
+2025-09-12 00:23:24 - TO: kwekuedward@gmail.com - SUBJECT: Product Approved - Beef - STATUS: SUCCESS - NOTE: Email sent successfully
+2025-09-12 01:02:29 - TO: andrewthomas@gmail.com - SUBJECT: 🎉 New Order Received - Order #46 - STATUS: SUCCESS - NOTE: Attempting to send real email
+2025-09-12 01:02:33 - TO: andrewthomas@gmail.com - SUBJECT: 🎉 New Order Received - Order #46 - STATUS: SUCCESS - NOTE: Email sent successfully
+2025-09-12 01:02:33 - TO: janesarfo@gmail.com - SUBJECT: ✅ Payment Successful - Order #46 - STATUS: SUCCESS - NOTE: Attempting to send real email
+2025-09-12 01:02:36 - TO: janesarfo@gmail.com - SUBJECT: ✅ Payment Successful - Order #46 - STATUS: SUCCESS - NOTE: Email sent successfully
+2025-09-12 01:44:07 - TO: johnmichaelson@gmail.com - SUBJECT: Product Approved - Beans - STATUS: SUCCESS - NOTE: Attempting to send real email
+2025-09-12 01:44:11 - TO: johnmichaelson@gmail.com - SUBJECT: Product Approved - Beans - STATUS: SUCCESS - NOTE: Email sent successfully
+2025-09-12 01:44:15 - TO: andrewthomas@gmail.com - SUBJECT: Product Approved - Banana - STATUS: SUCCESS - NOTE: Attempting to send real email
+2025-09-12 01:44:19 - TO: andrewthomas@gmail.com - SUBJECT: Product Approved - Banana - STATUS: SUCCESS - NOTE: Email sent successfully
+2025-09-12 01:44:24 - TO: nathanielsarfo@gmail.com - SUBJECT: Product Approved - Crocker Fish - STATUS: SUCCESS - NOTE: Attempting to send real email
+2025-09-12 01:44:27 - TO: nathanielsarfo@gmail.com - SUBJECT: Product Approved - Crocker Fish - STATUS: SUCCESS - NOTE: Email sent successfully
+2025-09-12 01:44:32 - TO: jamesbediako@gmail.com - SUBJECT: Product Approved - Live Poultry - STATUS: SUCCESS - NOTE: Attempting to send real email
+2025-09-12 01:44:35 - TO: jamesbediako@gmail.com - SUBJECT: Product Approved - Live Poultry - STATUS: SUCCESS - NOTE: Email sent successfully
+2025-09-12 01:44:41 - TO: emmanuelboateng@gmail.com - SUBJECT: Product Approved - Cabbage - STATUS: SUCCESS - NOTE: Attempting to send real email
+2025-09-12 01:44:45 - TO: emmanuelboateng@gmail.com - SUBJECT: Product Approved - Cabbage - STATUS: SUCCESS - NOTE: Email sent successfully
