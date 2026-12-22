@@ -6,22 +6,18 @@ require_once 'config_files/config.php';
 require_once 'config_files/paystack_config.php';
 require_once 'config_files/email_config_real.php';
 
-// Verify webhook signature (optional but recommended for production)
+// Verify the signature on every webhook before processing its event.
 function verifyWebhookSignature($payload, $signature) {
     $computed_signature = hash_hmac('sha512', $payload, PAYSTACK_SECRET_KEY);
-    return hash_equals($signature, $computed_signature);
+    return hash_equals($computed_signature, $signature);
 }
 
 // Get the payload
 $payload = file_get_contents('php://input');
 $signature = $_SERVER['HTTP_X_PAYSTACK_SIGNATURE'] ?? '';
 
-// Log webhook for debugging (remove in production)
-error_log("Paystack Webhook: " . $payload);
-
-// Verify signature if provided
-if ($signature && !verifyWebhookSignature($payload, $signature)) {
-    http_response_code(400);
+if (PAYSTACK_SECRET_KEY === '' || $signature === '' || !verifyWebhookSignature($payload, $signature)) {
+    http_response_code(401);
     exit('Invalid signature');
 }
 

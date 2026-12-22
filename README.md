@@ -64,5 +64,7 @@ agro-ecom/
    - Import the `farm.sql` file into the newly created database.
 3. **Configure the connection:**
    - Check the files inside `config_files/` and update your database credentials and any payment gateway keys as needed.
+   - Set `SMTP_USERNAME` and `SMTP_PASSWORD` in the PHP server environment to enable outgoing email. Do not store SMTP credentials in tracked files; email sending will fall back to the existing local backup when these variables are missing.
+   - Set `PAYSTACK_PUBLIC_KEY` and `PAYSTACK_SECRET_KEY` in the PHP server environment for payments. Do not store payment keys in tracked files; payment requests and webhooks will fail closed when the secret key is missing.
 4. **Run the application:**
    - Start Apache and MySQL, then open `http://localhost/agro-ecom/` in your browser.
